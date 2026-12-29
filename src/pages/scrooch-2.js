@@ -10,8 +10,8 @@ export default function Scrooch2() {
       <iframe
         src="https://scratch2.cattymod.app/editor"
         title="Scrooch 2 Scratch Editor"
-        width="500"
-        height="750"
+        width="750"
+        height="500"
         style={{
           border: 'none',
           borderRadius: '12px',
@@ -23,8 +23,8 @@ export default function Scrooch2() {
       <iframe
         src="/scrooch-2/converter.html"
         title="Scrooch 2 Converter"
-        width="500"
-        height="750"
+        width="750"
+        height="500"
         style={{
           border: 'none',
           borderRadius: '12px',
