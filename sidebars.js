@@ -43,6 +43,11 @@ const sidebars = {
         'tidyui.js',
       ],
     },
+    {
+  type: 'link',
+  label: 'Scrooch 2',
+  href: '/scrooch-2',
+},
   ],
 };
 
