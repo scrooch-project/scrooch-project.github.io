@@ -1,0 +1,163 @@
+# 💼 Getting Started with Scrooch 3
+
+Welcome to the **Scrooch 3 Modding Framework**! This guide will help you set up your Scratch-powered mod, customize it, and make it your own. No advanced coding knowledge is required—just follow along carefully. 😊
+
+---
+
+## 🧪 1. Create Your Mod Repository
+
+Scrooch 3 is hosted as a GitHub repository. To make your own copy:
+
+1. Fork Scrooch 3 via this link:
+   👉 [Fork Scrooch 3](https://github.com/scrooch-project/scrooch3/fork)
+2. GitHub will open the **“Fork repository”** page.
+3. Enter a **Repository name** for your mod (e.g., `MyScroochMod`).
+4. Click **Create fork**.
+
+✅ Now you have your own repository ready to edit.
+
+---
+
+## 🌍 2. Enable GitHub Pages
+
+To make your mod live online:
+
+1. Open your repository on GitHub.
+2. Go to **Settings → Pages**.
+3. Under **Source**, select:
+
+   * **Branch:** `editor`
+   * **Folder:** `/ (root)`
+4. GitHub will provide a public link like:
+
+```id="1f5uly"
+https://your-username.github.io/your-mod-name
+```
+
+💡 **Tip:** The first time you load your mod, wait a minute and press **CTRL+SHIFT+R** in your browser to see the latest changes.
+
+---
+
+## 🖼️ 3. Replace Icons & Assets
+
+You can change how your mod looks by swapping out icons and images. Some common files:
+
+| File Path                                            | What It Changes                   |
+| ---------------------------------------------------- | --------------------------------- |
+| `static/assets/10db5ce4c37ebd51abc46eb6840d4cfa.svg` | Stop button icon                  |
+| `static/assets/9525874be2b1d66bd448bf53400011a9.svg` | Green Flag icon (editor UI)       |
+| `static/blocks-media/green-flag.svg`                 | “When Flag Clicked” block icon    |
+| `static/blocks-media/blue-flag.svg`                  | Keep the same as `green-flag.svg` |
+| `static/assets/c80022cd3424a0dc9635de89433cf08e.svg` | "Show" Icon                       |
+| `static/assets/e214dc66bba3d014deaa931a2be33f53.svg` | "Hide" Icon                       |
+
+💡 **Pro Tip:** Keep file names the same or you might break the editor!
+
+---
+
+## 📝 4. Change Prompts in the Mod
+
+You can customize browser titles, alert messages, and other prompts that show your mod’s name.
+
+**Steps:**
+
+1. Open **both** `js/editor.js`, `js/player.js` and `js/fullscreen.js`.
+2. Press **Ctrl+F** and search for:
+
+```id="uz3mfv"
+Scrooch3
+```
+
+3. In the replace field, enter your mod name (or any text you want to show).
+4. Click **Replace All**.
+
+🎉 Some places that said `"Scrooch3"` will now show your mod's name.
+
+---
+
+## ⭐ 5. Customize the Featured Projects
+
+You can display your favorite Scratch projects at the bottom of your mod.
+
+**Steps:**
+
+1. Create a **studio** on Scratch and add the projects you want to feature.
+2. Copy the **studio ID** from the URL:
+   *Example:* `https://scratch.mit.edu/studios/51500179` → ID = `51500179`
+3. Open **`js/editor.js`**, **`js/player.js`** and **`js/fullscreen.js`**.
+4. Press **Ctrl+F** and search for the default ID:
+
+```id="ya9bkm"
+27205657
+```
+
+5. In the **replace field**, paste your studio ID.
+6. Click **Replace All**.
+
+✨ Your featured projects will now appear in your mod!
+
+---
+
+## 🔗 6. Edit Footer Links
+
+You can replace the footer links (like “TurboWarp Packager” or “Source Code”) with your own.
+
+**Steps:**
+
+1. Open **`js/editor.js`**, **`js/player.js`** and **`js/fullscreen.js`**
+2. Press **Ctrl+F** and search for:
+
+```id="psm1up"
+TurboWarp Packager
+```
+
+3. You’ll see code blocks like this:
+
+```js id="b6u6sr"
+  href: "https://docs.turbowarp.org/embedding"
+}, 'Embedding'), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("a", {
+  href: "https://docs.turbowarp.org/url-parameters"
+}, 'URL Parameters'), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("a", {
+  href: "https://github.com/TurboWarp/scratch-gui"
+}, 'Source Code'),
+```
+
+4. Change the text below each `href` to whatever you want users to see.
+5. Update the `href` to your own links if needed.
+
+⚠️ **Important:** Don’t delete the whole JSX block—just update names and URLs.
+
+---
+
+## 🔘 7. Add way more features to your mod
+
+You can add your own custom button next to the **“See Inside”** button, change the navbar colour and more!
+
+[Open This Guide](./🍓-Addons) to learn how to add them!
+
+---
+
+## 🎨 8. Extra Tips for Beginners
+
+* **Preview often:** Refresh your GitHub Pages link with **CTRL+SHIFT+R** after edits to see updates.
+* **Backup before big changes:** Copy your files before doing a big Replace All.
+* **Experiment safely:** The template is designed to be easy to tweak. Nothing will break permanently if you follow the steps carefully.
+
+---
+
+## 🛠️ 9. Tinker Around!
+
+Once your mod is working, don’t be afraid to try different things:
+
+* Experiment with new prompts or featured projects.
+* Replace icons or change block colors.
+* Test changes to find ways to edit elements
+
+💡 **If you need any help or find a new modding feature, go here:**
+[https://github.com/scrooch-project/Scrooch3/issues](https://github.com/scrooch-project/Scrooch3/issues)
+
+---
+
+Scrooch 3 is based on [PenguinMod’s `gh-pages` branch](https://github.com/PenguinMod/penguinmod.github.io/tree/gh-pages/). Have fun creating your own Scratch-powered mod! 🎉
+
+Also, if you just created a mod, Drop it in a blank issue for a shout-out!
