@@ -1,6 +1,7 @@
 const sidebars = {
   tutorialSidebar: [
     'index',
+    'what-is-scrooch',
     {
       type: 'category',
       label: 'Scrooch',
