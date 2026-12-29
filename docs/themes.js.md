@@ -1,4 +1,4 @@
-# 🎨 themes.js
+# 🎨 theme.js
 
 **Theme.js** lets you change the colour of the top bar. You can change it to any colour you want. Just open the file (scrooch3/theme.js) and then find "#B068EE" and replace it with a HEX colour code. Search Google to find these codes.
 
