@@ -27,7 +27,7 @@ export default function Home() {
 
               <Link
                 className="button button--secondary button--lg"
-                to="/docs/Welcome-to-Scrooch-3"
+                to="/docs/what-is-scrooch"
               >
                 What is Scrooch 3?
               </Link>
