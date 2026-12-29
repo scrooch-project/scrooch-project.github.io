@@ -35,7 +35,7 @@ const sidebars = {
         'Addons',
         'What-are-addons',
         'changeButton.js',
-        'theme.js',
+        'themes.js',
         'home.js',
         'default.js',
         'moreNames',
