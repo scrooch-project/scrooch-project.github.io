@@ -25,7 +25,7 @@ const config = {
           ],
         },
 
-        blog: false,
+        blog: {},
 
         theme: {
           customCss: './src/css/custom.css',
@@ -52,6 +52,11 @@ const config = {
           to: '/docs/',
           label: 'Documentation',
           position: 'left',
+        },
+        {
+          to: '/blog',
+          label: 'Blog',
+          position: 'right',
         },
         {
           href: 'https://github.com/scrooch-project',
