@@ -1,0 +1,51 @@
+.scrooch-home .hero {
+  padding: 100px 20px;
+  text-align: center;
+  background: var(--ifm-hero-background-color);
+}
+
+.scrooch-home .hero h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+}
+
+.scrooch-home .hero p {
+  font-size: 1.3rem;
+  opacity: 0.8;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+.feature {
+  padding: 25px;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 14px;
+}
+
+.feature h2 {
+  font-size: 1.4rem;
+}
+
+@media (max-width: 768px) {
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  .scrooch-home .hero h1 {
+    font-size: 2.3rem;
+  }
+}
