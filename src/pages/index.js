@@ -53,11 +53,11 @@ export default function Home() {
           </div>
 
           <div className="feature">
-            <h2>🛠️ Addon Development</h2>
+            <h2>🛠️ Addons</h2>
             <p>
-              Learn how to create your own Scrooch addons.
+              Add built-in userscripts to your mod.
             </p>
-            <Link to="/docs/changeButton.js">Get started →</Link>
+            <Link to="/docs/addons">Get started →</Link>
           </div>
         </section>
       </main>
