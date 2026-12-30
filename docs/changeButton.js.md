@@ -35,7 +35,7 @@ span.textContent = "Google";
 
 ### 📄 Step 2: Enable the Script
 
-1. Open both:
+1. Open:
     * `index.html`
     * `editor.html`
     * `fullscreen.html`
