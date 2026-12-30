@@ -2,7 +2,7 @@
 
 **Addons** *(not to be confused with the TurboWarp Addons shown in the Scrooch navbar)* are a feature in **Scrooch 3** that let you apply **permanent custom modifications** to the editor.
 
-Unlike editing `editor.js` or `player.js`, addons are:
+Unlike editing `editor.js`, `fullscreen.js` or `player.js`, addons are:
 
 * ✅ Easier to install
 * ✅ Safer (no risk of breaking core files)
@@ -20,10 +20,11 @@ Want to see how an addon works?
 
 ## 📥 Installing an Addon
 
-To install an addon, add a `<script>` tag to both:
+To install an addon, add a `<script>` tag to:
 
 * `index.html`
 * `editor.html`
+* `fullscreen.html`
 
 Place it **just above the closing `<body>` tag** (second-to-last line):
 
